@@ -1,0 +1,15 @@
+// Only read when Diorama is built alone: a mod that includes it as a subproject has its own settings
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+    }
+    plugins {
+        id 'net.neoforged.moddev' version '2.0.151'
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
+
+rootProject.name = 'Diorama'

@@ -22,3 +22,9 @@ DioramaScene scene = DioramaScene.builder(Identifier.fromNamespaceAndPath("my_mo
 
 DioramaRegistry.register(scene, Items.CAMPFIRE);
 ```
+
+## Building
+```bash
+./gradlew build
+```
+The mod ends up in `build/libs`. To build it along with your own mod, add this repository as a submodule in `diorama/` and put `include 'diorama'` in your `settings.gradle`.
